@@ -2,6 +2,8 @@
 
 A GNOME Shell 48 extension that improves the calendar and notification menu with a customizable two-column layout.
 
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/41e18a7e-5b74-4781-8b48-f0923b4b0e41" /><img width="350" alt="image" src="https://github.com/user-attachments/assets/7da46632-9f46-4b75-9ce1-957729e990cd" />
+
 ## Features
 
 - Fixed-width, two-column (50/50) layout.
