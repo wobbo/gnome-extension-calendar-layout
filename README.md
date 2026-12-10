@@ -1,4 +1,4 @@
-# Wobbo Calendar Layout v1.0
+# Wobbo Calendar Layout v1.1
 
 A GNOME Shell 48 extension that improves the calendar and notification menu with a customizable two-column layout.
 
