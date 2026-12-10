@@ -18,7 +18,8 @@ A GNOME Shell 48 extension that improves the calendar and notification menu with
 Download `wobbo-calendar-layout@wobbo.org-v1.0.zip` and run the following command from the download directory:
 
 ```bash
-gnome-extensions install --force wobbo-calendar-layout@wobbo.org-v1.0.zip
+wget https://github.com/wobbo/gnome-extension-calendar-layout/releases/download/v1.1/wobbo-calendar-layout@wobbo.org-v1.1.zip
+gnome-extensions install --force wobbo-calendar-layout@wobbo.org-v1.1.zip
 ```
 
 Log out and back in, then enable the extension:
